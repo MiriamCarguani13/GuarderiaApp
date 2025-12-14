@@ -15,9 +15,18 @@ namespace GuarderiaApp
         public FrmMenuPrincipal()
         {
             InitializeComponent();
+            // Wire button events
+            this.Load += FrmMenuPrincipal_Load;
+            this.btnNinos.Click += btnNinos_Click;
+            this.btnAsistencia.Click += btnAsistencia_Click;
+            this.btnFacturacion.Click += btnFacturacion_Click;
+            this.btnServicios.Click += btnServicios_Click;
+            this.btnTienda.Click += btnTienda_Click;
+            this.btnReportes.Click += btnReportes_Click;
+            this.btnSalir.Click += btnSalir_Click;
         }
 
-        private void FrmMenu_Load(object sender, EventArgs e)
+        private void FrmMenuPrincipal_Load(object sender, EventArgs e)
         {
             if (ConexionBD.ProbarConexion())
             {
@@ -33,38 +42,50 @@ namespace GuarderiaApp
 
         private void btnNinos_Click(object sender, EventArgs e)
         {
-            FrmNinos frm = new FrmNinos();
-            frm.ShowDialog();
+            using (var frm = new FrmNinos())
+            {
+                frm.ShowDialog();
+            }
         }
 
         private void btnAsistencia_Click(object sender, EventArgs e)
         {
-            FrmAsistencia frm = new FrmAsistencia();
-            frm.ShowDialog();
+            using (var frm = new FrmAsistencia())
+            {
+                frm.ShowDialog();
+            }
         }
 
         private void btnFacturacion_Click(object sender, EventArgs e)
         {
-            FrmFacturacion frm = new FrmFacturacion();
-            frm.ShowDialog();
+            using (var frm = new FrmFacturacion())
+            {
+                frm.ShowDialog();
+            }
         }
 
         private void btnServicios_Click(object sender, EventArgs e)
         {
-            FrmServiciosAdicionales frm = new FrmServiciosAdicionales();
-            frm.ShowDialog();
+            using (var frm = new FrmServiciosAdicionales())
+            {
+                frm.ShowDialog();
+            }
         }
 
         private void btnTienda_Click(object sender, EventArgs e)
         {
-            FrmTiendaLavanderia frm = new FrmTiendaLavanderia();
-            frm.ShowDialog();
+            using (var frm = new FrmTiendaLavanderia())
+            {
+                frm.ShowDialog();
+            }
         }
 
         private void btnReportes_Click(object sender, EventArgs e)
         {
-            FrmReportes frm = new FrmReportes();
-            frm.ShowDialog();
+            using (var frm = new FrmReportes())
+            {
+                frm.ShowDialog();
+            }
         }
 
         private void btnSalir_Click(object sender, EventArgs e)

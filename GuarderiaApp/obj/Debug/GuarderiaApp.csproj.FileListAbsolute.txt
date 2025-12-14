@@ -30,3 +30,9 @@ C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaAp
 C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.pdb
 C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmMenuPrincipal.resources
 C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmNinos.resources
+C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmAsistencia.resources
+C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmFacturacion.resources
+C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmServiciosAdicionales.resources
+C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmTiendaLavanderia.resources
+C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmReportes.resources
+C:\Users\Lenovo\OneDrive - Fundación Estudiantes UPSA\Base de datos\GuarderiaApp\GuarderiaApp\obj\Debug\GuarderiaApp.FrmPagoServicios.resources

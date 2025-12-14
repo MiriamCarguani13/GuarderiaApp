@@ -66,6 +66,58 @@ namespace GuarderiaApp
             return dt;
         }
 
+        // Nuevos métodos para ejecutar consultas SQL en texto (CommandType.Text)
+        public static void EjecutarSQL(string sql, MySqlParameter[] parametros = null)
+        {
+            using (MySqlConnection conexion = new MySqlConnection(cadena))
+            {
+                try
+                {
+                    conexion.Open();
+                    using (MySqlCommand cmd = new MySqlCommand(sql, conexion))
+                    {
+                        cmd.CommandType = CommandType.Text;
+                        if (parametros != null)
+                            cmd.Parameters.AddRange(parametros);
+
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+                catch (Exception ex)
+                {
+                    throw new Exception("Error al ejecutar la consulta SQL: " + ex.Message);
+                }
+            }
+        }
+
+        public static DataTable ObtenerDatosSQL(string sql, MySqlParameter[] parametros = null)
+        {
+            DataTable dt = new DataTable();
+            using (MySqlConnection conexion = new MySqlConnection(cadena))
+            {
+                try
+                {
+                    conexion.Open();
+                    using (MySqlCommand cmd = new MySqlCommand(sql, conexion))
+                    {
+                        cmd.CommandType = CommandType.Text;
+                        if (parametros != null)
+                            cmd.Parameters.AddRange(parametros);
+
+                        using (MySqlDataReader reader = cmd.ExecuteReader())
+                        {
+                            dt.Load(reader);
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    throw new Exception("Error al obtener datos SQL: " + ex.Message);
+                }
+            }
+            return dt;
+        }
+
         // Método para probar la conexión (útil al inicio)
         public static bool ProbarConexion()
         {

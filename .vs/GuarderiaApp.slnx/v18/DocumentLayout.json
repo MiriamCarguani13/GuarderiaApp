@@ -3,24 +3,116 @@
   "WorkspaceRootPath": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmninos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmninos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\guarderiaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmmenuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmmenuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\guarderiaapp\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\guarderiaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\guarderiaapp\\frmmenuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmmenuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmpagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmpagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmpagoservicios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmpagoservicios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmpagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmpagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmreportes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmreportes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmtiendalavanderia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmtiendalavanderia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmtiendalavanderia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmtiendalavanderia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmtiendalavanderia.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmtiendalavanderia.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmserviciosadicionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmserviciosadicionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmserviciosadicionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmserviciosadicionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmserviciosadicionales.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmserviciosadicionales.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmninos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmninos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\guarderiaapp\\frmninos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmninos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmasistencia.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmasistencia.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmfacturacion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmfacturacion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmfacturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmfacturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmfacturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmfacturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmninos.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmninos.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmasistencia.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmasistencia.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|c:\\users\\lenovo\\onedrive - fundaci\u00F3n estudiantes upsa\\base de datos\\guarderiaapp\\guarderiaapp\\frmninos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6582833-D45E-4B5D-8DC5-2067B534B789}|GuarderiaApp\\GuarderiaApp.csproj|solutionrelative:guarderiaapp\\frmninos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,23 +122,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FrmNinos.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.cs",
-              "RelativeDocumentMoniker": "GuarderiaApp\\FrmNinos.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.cs [Dise\u00F1o]",
-              "RelativeToolTip": "GuarderiaApp\\FrmNinos.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T01:30:51.177Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\App.config",
+              "RelativeDocumentMoniker": "GuarderiaApp\\App.config",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\App.config",
+              "RelativeToolTip": "GuarderiaApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-14T21:38:06.638Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\ConexionBD.cs",
+              "RelativeToolTip": "GuarderiaApp\\ConexionBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T23:12:15.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "FrmMenuPrincipal.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.cs",
               "RelativeDocumentMoniker": "GuarderiaApp\\FrmMenuPrincipal.cs",
@@ -58,26 +164,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FrmMenuPrincipal.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
-              "RelativeDocumentMoniker": "GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
-              "RelativeToolTip": "GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
-              "ViewState": "AgIAAIwAAAAAAAAAAAAowJIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T00:38:42.363Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
               "Title": "FrmMenuPrincipal.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.cs",
               "RelativeDocumentMoniker": "GuarderiaApp\\FrmMenuPrincipal.cs",
               "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.cs",
               "RelativeToolTip": "GuarderiaApp\\FrmMenuPrincipal.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAmwEwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-13T23:17:54.939Z",
               "EditorCaption": ""
@@ -85,15 +178,305 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ConexionBD.cs",
-              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\ConexionBD.cs",
-              "RelativeDocumentMoniker": "GuarderiaApp\\ConexionBD.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\ConexionBD.cs",
-              "RelativeToolTip": "GuarderiaApp\\ConexionBD.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAASwAwAAAAAAAAAAAAAAA==",
+              "Title": "FrmMenuPrincipal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmMenuPrincipal.Designer.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAAJwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T23:12:15.649Z",
+              "WhenOpened": "2025-12-14T00:38:42.363Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmReportes.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmReportes.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmReportes.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmReportes.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmReportes.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:20:30.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmPagoServicios.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmPagoServicios.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmPagoServicios.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmPagoServicios.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmPagoServicios.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:27:34.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmPagoServicios.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmPagoServicios.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmPagoServicios.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmPagoServicios.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmPagoServicios.Designer.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:26:49.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmPagoServicios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmPagoServicios.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmPagoServicios.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmPagoServicios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmPagoServicios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:24:42.522Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmReportes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmReportes.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmReportes.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmReportes.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmReportes.Designer.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:19:51.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmReportes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmReportes.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmReportes.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmReportes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmReportes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:18:15.673Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmTiendaLavanderia.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmTiendaLavanderia.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmTiendaLavanderia.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmTiendaLavanderia.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmTiendaLavanderia.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:15:21.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmTiendaLavanderia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmTiendaLavanderia.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmTiendaLavanderia.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmTiendaLavanderia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmTiendaLavanderia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:13:21.718Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmTiendaLavanderia.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmTiendaLavanderia.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmTiendaLavanderia.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmTiendaLavanderia.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmTiendaLavanderia.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:14:44.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmServiciosAdicionales.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmServiciosAdicionales.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmServiciosAdicionales.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmServiciosAdicionales.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmServiciosAdicionales.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:12:13.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmServiciosAdicionales.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmServiciosAdicionales.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmServiciosAdicionales.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmServiciosAdicionales.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmServiciosAdicionales.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:09:22.27Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmServiciosAdicionales.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmServiciosAdicionales.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmServiciosAdicionales.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmServiciosAdicionales.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmServiciosAdicionales.Designer.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:11:40.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmNinos.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmNinos.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmNinos.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowG0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:24:17.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmNinos.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmNinos.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmNinos.Designer.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:29:48.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmAsistencia.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmAsistencia.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmAsistencia.Designer.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:45:13.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmAsistencia.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmAsistencia.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmAsistencia.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAlwJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:48:49.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmFacturacion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmFacturacion.Designer.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmFacturacion.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmFacturacion.Designer.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmFacturacion.Designer.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAALMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:05:41.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmFacturacion.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmFacturacion.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmFacturacion.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmFacturacion.cs",
+              "RelativeToolTip": "GuarderiaApp\\FrmFacturacion.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:06:25.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmFacturacion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmFacturacion.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmFacturacion.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmFacturacion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmFacturacion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:02:00.068Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmAsistencia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmAsistencia.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmAsistencia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:41:28.035Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmNinos.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.resx",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmNinos.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.resx",
+              "RelativeToolTip": "GuarderiaApp\\FrmNinos.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-14T20:50:27.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmAsistencia.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.resx",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmAsistencia.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmAsistencia.resx",
+              "RelativeToolTip": "GuarderiaApp\\FrmAsistencia.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-14T20:50:07.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmNinos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.cs",
+              "RelativeDocumentMoniker": "GuarderiaApp\\FrmNinos.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive - Fundaci\u00F3n Estudiantes UPSA\\Base de datos\\GuarderiaApp\\GuarderiaApp\\FrmNinos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GuarderiaApp\\FrmNinos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T01:30:51.177Z",
+              "EditorCaption": " [Dise\u00F1o]"
             }
           ]
         }

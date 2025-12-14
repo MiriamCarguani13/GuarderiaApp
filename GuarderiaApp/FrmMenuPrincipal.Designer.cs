@@ -29,15 +29,13 @@
         private void InitializeComponent()
         {
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            this.noseee = new System.Windows.Forms.Button();
-            this.Salir = new System.Windows.Forms.Button();
-            this.Reportes = new System.Windows.Forms.Button();
-            this.Tienda_y_Lavandería = new System.Windows.Forms.Button();
-            this.Servicios_Adicionales = new System.Windows.Forms.Button();
-            this.Registro_Diario = new System.Windows.Forms.Button();
-            this.Facturación_Mensual = new System.Windows.Forms.Button();
-            this.Gestion_de_Ninos = new System.Windows.Forms.Button();
-            this.nose = new System.Windows.Forms.Button();
+            this.btnNinos = new System.Windows.Forms.Button();
+            this.btnAsistencia = new System.Windows.Forms.Button();
+            this.btnFacturacion = new System.Windows.Forms.Button();
+            this.btnServicios = new System.Windows.Forms.Button();
+            this.btnTienda = new System.Windows.Forms.Button();
+            this.btnReportes = new System.Windows.Forms.Button();
+            this.btnSalir = new System.Windows.Forms.Button();
             this.tableLayoutPanel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -47,15 +45,13 @@
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
-            this.tableLayoutPanel1.Controls.Add(this.noseee, 2, 2);
-            this.tableLayoutPanel1.Controls.Add(this.Salir, 0, 2);
-            this.tableLayoutPanel1.Controls.Add(this.Reportes, 2, 1);
-            this.tableLayoutPanel1.Controls.Add(this.Tienda_y_Lavandería, 1, 1);
-            this.tableLayoutPanel1.Controls.Add(this.Servicios_Adicionales, 0, 1);
-            this.tableLayoutPanel1.Controls.Add(this.Registro_Diario, 1, 0);
-            this.tableLayoutPanel1.Controls.Add(this.Facturación_Mensual, 2, 0);
-            this.tableLayoutPanel1.Controls.Add(this.Gestion_de_Ninos, 0, 0);
-            this.tableLayoutPanel1.Controls.Add(this.nose, 1, 2);
+            this.tableLayoutPanel1.Controls.Add(this.btnNinos, 0, 0);
+            this.tableLayoutPanel1.Controls.Add(this.btnAsistencia, 1, 0);
+            this.tableLayoutPanel1.Controls.Add(this.btnFacturacion, 2, 0);
+            this.tableLayoutPanel1.Controls.Add(this.btnServicios, 0, 1);
+            this.tableLayoutPanel1.Controls.Add(this.btnTienda, 1, 1);
+            this.tableLayoutPanel1.Controls.Add(this.btnReportes, 2, 1);
+            this.tableLayoutPanel1.Controls.Add(this.btnSalir, 0, 2);
             this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel1.Location = new System.Drawing.Point(0, 0);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
@@ -66,107 +62,109 @@
             this.tableLayoutPanel1.Size = new System.Drawing.Size(800, 450);
             this.tableLayoutPanel1.TabIndex = 0;
             // 
-            // noseee
+            // btnNinos
             // 
-            this.noseee.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.noseee.Location = new System.Drawing.Point(535, 303);
-            this.noseee.Name = "noseee";
-            this.noseee.Size = new System.Drawing.Size(262, 144);
-            this.noseee.TabIndex = 10;
-            this.noseee.Text = "nosee";
-            this.noseee.UseVisualStyleBackColor = true;
+            this.btnNinos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnNinos.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnNinos.ForeColor = System.Drawing.Color.White;
+            this.btnNinos.BackColor = System.Drawing.Color.LightGreen;
+            this.btnNinos.Location = new System.Drawing.Point(3, 3);
+            this.btnNinos.Name = "btnNinos";
+            this.btnNinos.Size = new System.Drawing.Size(260, 144);
+            this.btnNinos.TabIndex = 0;
+            this.btnNinos.Text = "Gestión de Niños";
+            this.btnNinos.UseVisualStyleBackColor = false;
             // 
-            // Salir
+            // btnAsistencia
             // 
-            this.Salir.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Salir.Location = new System.Drawing.Point(3, 303);
-            this.Salir.Name = "Salir";
-            this.Salir.Size = new System.Drawing.Size(260, 144);
-            this.Salir.TabIndex = 2;
-            this.Salir.Text = "Salir";
+            this.btnAsistencia.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnAsistencia.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnAsistencia.ForeColor = System.Drawing.Color.White;
+            this.btnAsistencia.BackColor = System.Drawing.Color.SkyBlue;
+            this.btnAsistencia.Location = new System.Drawing.Point(269, 3);
+            this.btnAsistencia.Name = "btnAsistencia";
+            this.btnAsistencia.Size = new System.Drawing.Size(260, 144);
+            this.btnAsistencia.TabIndex = 1;
+            this.btnAsistencia.Text = "Registro Diario";
+            this.btnAsistencia.UseVisualStyleBackColor = false;
             // 
-            // Reportes
+            // btnFacturacion
             // 
-            this.Reportes.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Reportes.Location = new System.Drawing.Point(535, 153);
-            this.Reportes.Name = "Reportes";
-            this.Reportes.Size = new System.Drawing.Size(262, 144);
-            this.Reportes.TabIndex = 3;
-            this.Reportes.Text = "Reportes";
+            this.btnFacturacion.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnFacturacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnFacturacion.ForeColor = System.Drawing.Color.White;
+            this.btnFacturacion.BackColor = System.Drawing.Color.Orange;
+            this.btnFacturacion.Location = new System.Drawing.Point(535, 3);
+            this.btnFacturacion.Name = "btnFacturacion";
+            this.btnFacturacion.Size = new System.Drawing.Size(262, 144);
+            this.btnFacturacion.TabIndex = 2;
+            this.btnFacturacion.Text = "Facturación Mensual";
+            this.btnFacturacion.UseVisualStyleBackColor = false;
             // 
-            // Tienda_y_Lavandería
+            // btnServicios
             // 
-            this.Tienda_y_Lavandería.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Tienda_y_Lavandería.Location = new System.Drawing.Point(269, 153);
-            this.Tienda_y_Lavandería.Name = "Tienda_y_Lavandería";
-            this.Tienda_y_Lavandería.Size = new System.Drawing.Size(260, 144);
-            this.Tienda_y_Lavandería.TabIndex = 4;
-            this.Tienda_y_Lavandería.Text = "Tienda y Lavandería";
+            this.btnServicios.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnServicios.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnServicios.ForeColor = System.Drawing.Color.White;
+            this.btnServicios.BackColor = System.Drawing.Color.MediumPurple;
+            this.btnServicios.Location = new System.Drawing.Point(3, 153);
+            this.btnServicios.Name = "btnServicios";
+            this.btnServicios.Size = new System.Drawing.Size(260, 144);
+            this.btnServicios.TabIndex = 3;
+            this.btnServicios.Text = "Servicios Adicionales";
+            this.btnServicios.UseVisualStyleBackColor = false;
             // 
-            // Servicios_Adicionales
+            // btnTienda
             // 
-            this.Servicios_Adicionales.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Servicios_Adicionales.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.Servicios_Adicionales.Location = new System.Drawing.Point(3, 153);
-            this.Servicios_Adicionales.Name = "Servicios_Adicionales";
-            this.Servicios_Adicionales.Size = new System.Drawing.Size(260, 144);
-            this.Servicios_Adicionales.TabIndex = 5;
-            this.Servicios_Adicionales.Text = "Servicios Adicionales";
+            this.btnTienda.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnTienda.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnTienda.ForeColor = System.Drawing.Color.White;
+            this.btnTienda.BackColor = System.Drawing.Color.Gold;
+            this.btnTienda.Location = new System.Drawing.Point(269, 153);
+            this.btnTienda.Name = "btnTienda";
+            this.btnTienda.Size = new System.Drawing.Size(260, 144);
+            this.btnTienda.TabIndex = 4;
+            this.btnTienda.Text = "Tienda y Lavandería";
+            this.btnTienda.UseVisualStyleBackColor = false;
             // 
-            // Registro_Diario
+            // btnReportes
             // 
-            this.Registro_Diario.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.Registro_Diario.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Registro_Diario.Location = new System.Drawing.Point(269, 3);
-            this.Registro_Diario.Name = "Registro_Diario";
-            this.Registro_Diario.Size = new System.Drawing.Size(260, 144);
-            this.Registro_Diario.TabIndex = 6;
-            this.Registro_Diario.Text = "Registro Diario (Asistencia y Comida)";
-            this.Registro_Diario.UseVisualStyleBackColor = false;
+            this.btnReportes.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnReportes.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnReportes.ForeColor = System.Drawing.Color.White;
+            this.btnReportes.BackColor = System.Drawing.Color.DarkBlue;
+            this.btnReportes.Location = new System.Drawing.Point(535, 153);
+            this.btnReportes.Name = "btnReportes";
+            this.btnReportes.Size = new System.Drawing.Size(262, 144);
+            this.btnReportes.TabIndex = 5;
+            this.btnReportes.Text = "Reportes";
+            this.btnReportes.UseVisualStyleBackColor = false;
             // 
-            // Facturación_Mensual
+            // btnSalir
             // 
-            this.Facturación_Mensual.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Facturación_Mensual.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.Facturación_Mensual.Location = new System.Drawing.Point(535, 3);
-            this.Facturación_Mensual.Name = "Facturación_Mensual";
-            this.Facturación_Mensual.Size = new System.Drawing.Size(262, 144);
-            this.Facturación_Mensual.TabIndex = 8;
-            this.Facturación_Mensual.Text = "Facturación Mensual";
-            // 
-            // Gestion_de_Ninos
-            // 
-            this.Gestion_de_Ninos.BackColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.Gestion_de_Ninos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Gestion_de_Ninos.Location = new System.Drawing.Point(3, 3);
-            this.Gestion_de_Ninos.Name = "Gestion_de_Ninos";
-            this.Gestion_de_Ninos.Size = new System.Drawing.Size(260, 144);
-            this.Gestion_de_Ninos.TabIndex = 7;
-            this.Gestion_de_Ninos.Text = "Gestion de Ninos";
-            this.Gestion_de_Ninos.UseVisualStyleBackColor = false;
-            // 
-            // nose
-            // 
-            this.nose.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.nose.Location = new System.Drawing.Point(269, 303);
-            this.nose.Name = "nose";
-            this.nose.Size = new System.Drawing.Size(260, 144);
-            this.nose.TabIndex = 9;
-            this.nose.Text = "nose";
-            this.nose.UseVisualStyleBackColor = true;
+            this.btnSalir.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnSalir.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnSalir.ForeColor = System.Drawing.Color.White;
+            this.btnSalir.BackColor = System.Drawing.Color.Gray;
+            this.btnSalir.Location = new System.Drawing.Point(3, 303);
+            this.btnSalir.Name = "btnSalir";
+            this.btnSalir.Size = new System.Drawing.Size(260, 144);
+            this.btnSalir.TabIndex = 6;
+            this.btnSalir.Text = "Salir";
+            this.btnSalir.UseVisualStyleBackColor = false;
             // 
             // FrmMenuPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.BackColor = System.Drawing.Color.LightBlue;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.tableLayoutPanel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Name = "FrmMenuPrincipal";
             this.Text = "Sistema de Gestión - Guardería";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            this.Load += new System.EventHandler(this.FrmMenu_Load);
+            this.Load += new System.EventHandler(this.FrmMenuPrincipal_Load);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
@@ -175,15 +173,13 @@
         #endregion
 
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
-        private System.Windows.Forms.Button Registro_Diario;
-        private System.Windows.Forms.Button Salir;
-        private System.Windows.Forms.Button Reportes;
-        private System.Windows.Forms.Button Tienda_y_Lavandería;
-        private System.Windows.Forms.Button Servicios_Adicionales;
-        private System.Windows.Forms.Button Gestion_de_Ninos;
-        private System.Windows.Forms.Button Facturación_Mensual;
-        private System.Windows.Forms.Button nose;
-        private System.Windows.Forms.Button noseee;
+        private System.Windows.Forms.Button btnNinos;
+        private System.Windows.Forms.Button btnAsistencia;
+        private System.Windows.Forms.Button btnFacturacion;
+        private System.Windows.Forms.Button btnServicios;
+        private System.Windows.Forms.Button btnTienda;
+        private System.Windows.Forms.Button btnReportes;
+        private System.Windows.Forms.Button btnSalir;
     }
 }
 
